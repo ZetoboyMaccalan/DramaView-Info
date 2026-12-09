@@ -3,6 +3,7 @@
     { "name": "NunoDrama", "category": "Drama", "url": "https://nunodrama.my.id" },
     { "name": "Dramafren Shortmax", "category": "Drama", "url": "https://shortmax.shorttw.live/" },
     { "name": "WebDracin", "category": "Drama", "url": "https://webdracin.com/" },
-{ "name": "YouTube", "category": "YouTube", "url": "https://youtube.com" }
+    { "name": "YouTube", "category": "YouTube", "url": "https://youtube.com" },
+    { "name": "Shokuja.ID", "category": "Anime", "url": "https://x6.sokuja.uk/" },
   ]
 }
