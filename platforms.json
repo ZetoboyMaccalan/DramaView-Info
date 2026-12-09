@@ -3,6 +3,7 @@
     { "name": "NunoDrama", "category": "Drama", "url": "https://nunodrama.my.id" },
     { "name": "Dramafren Shortmax", "category": "Drama", "url": "https://shortmax.shorttw.live/" },
     { "name": "WebDracin", "category": "Drama", "url": "https://webdracin.com/" },
-    { "name": "YouTube", "category": "YouTube", "url": "https://youtube.com" }
+    { "name": "YouTube", "category": "YouTube", "url": "https://youtube.com" },
+    { "name": "NontonAnimeID", "category": "Anime", "url": "https://s13.nontonanimeid.boats/" }
   ]
 }
