@@ -1,1 +1,7 @@
-Test
+✓ Update DNS Built-in
+✓ Fix bug video downloader & batch
+✓ Optimasi aplikasi supaya lebih ringan
++ Menambahkan mode 18+ 
++ Menambahkan fitur "tambahkan source" mandiri
+-/ Fitur Translate masih tahap uji coba, hanya support .vtt dan sejenisnya. Untuk realtime audio belum bisa.
+
