@@ -1,7 +1,9 @@
 ✓ Update DNS Built-in
 ✓ Fix bug video downloader & batch
+✓ Fix bug 401/403/501 di setiap domain
 ✓ Optimasi aplikasi supaya lebih ringan
-+ Menambahkan mode 18+ 
++ Menambahkan mode 18+
++ Menambahkan fitur Connection Logs
 + Menambahkan fitur "tambahkan source" mandiri
 -/ Fitur Translate masih tahap uji coba, hanya support .vtt dan sejenisnya. Untuk realtime audio belum bisa.
 
