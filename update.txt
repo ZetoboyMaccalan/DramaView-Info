@@ -5,5 +5,6 @@
 + Menambahkan mode 18+
 + Menambahkan fitur Connection Logs
 + Menambahkan fitur "tambahkan source" mandiri
+★ Penyesuaian: Adblock bisa ditambah source mandiri menggunakan raw github (bisa tanya ai)
 -/ Fitur Translate masih tahap uji coba, hanya support .vtt dan sejenisnya. Untuk realtime audio belum bisa.
 
