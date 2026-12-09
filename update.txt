@@ -1,3 +1,4 @@
+v2.2
 ✓ Update DNS Built-in
 ✓ Fix bug video downloader & batch
 ✓ Fix bug 401/403/501 di setiap domain
