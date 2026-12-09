@@ -1,4 +1,4 @@
-v**2.3**
+v2.3
 ✓ Fix Stream Player Cors
 -
 v2.2
