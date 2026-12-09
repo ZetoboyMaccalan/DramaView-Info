@@ -1,5 +1,6 @@
-v2.3
-Fix Stream Player Cors
+v**2.3**
+✓ Fix Stream Player Cors
+-
 v2.2
 ✓ Update DNS Built-in
 ✓ Fix bug video downloader & batch
