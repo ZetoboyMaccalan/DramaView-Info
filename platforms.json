@@ -3,10 +3,10 @@
     { "name": "NunoDrama", "category": "Drama", "url": "https://nunodrama.my.id" },
     { "name": "Dramafren Shortmax", "category": "Drama", "url": "https://shortmax.shorttw.live/" },
     { "name": "WebDracin", "category": "Drama", "url": "https://webdracin.com/" },
-    { "name": "18EU", "category": "Film", "url": "https://18eu.net/" },
-    { "name": "2DHive", "category": "Film", "url": "https://2dhive.com/" },
-    { "name": "3XChina", "category": "Film", "url": "https://3xchina.page/" },
-    { "name": "18PornComic", "category": "Komik", "url": "https://18porncomic.com/" },
-    { "name": "3Hentai", "category": "Komik", "url": "https://3hentai.net/" }
+    { "name": "18EU", "category": "Film", "url": "https://18eu.net/", "age": 18 },
+    { "name": "2DHive", "category": "Film", "url": "https://2dhive.com/", "age": 18 },
+    { "name": "3XChina", "category": "Film", "url": "https://3xchina.page/", "age": 18 },
+    { "name": "18PornComic", "category": "Komik", "url": "https://18porncomic.com/", "age": 18 },
+    { "name": "3Hentai", "category": "Komik", "url": "https://3hentai.net/", "age": 18 }
   ]
 }
