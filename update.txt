@@ -1,14 +1,12 @@
-v2.3
-✓ Fix Stream Player Cors
--
-v2.2
-✓ Update DNS Built-in
-✓ Fix bug video downloader & batch
-✓ Fix bug 401/403/501 di setiap domain
-✓ Optimasi aplikasi supaya lebih ringan
-+ Menambahkan mode 18+
-+ Menambahkan fitur Connection Logs
-+ Menambahkan fitur "tambahkan source" mandiri
-★ Penyesuaian: Adblock bisa ditambah source mandiri menggunakan raw github (bisa tanya ai)
--/ Fitur Translate masih tahap uji coba, hanya support .vtt dan sejenisnya. Untuk realtime audio belum bisa.
+DramaView v2.4 - Update & Penyegaran Fitur!
 
+Apa yang baru di versi v2.4:
+• Tampilan Lebih Lega & Rapi: Header atas kini lebih ringkas (logo DV menyatu dengan pemilih Web), tombol Refresh dipindah ke atas, ukuran teks lebih proporsional, dan menu pengaturan dikelompokkan agar tidak penuh sesak.
+• Halaman Unduhan & Batch Queue: Ikon baru di navbar bawah untuk membuka daftar video terdeteksi. Mendukung pilih banyak episode sekaligus dengan sistem antrean unduh berurutan (1 per 1 agar stabil dan aman dari limit server).
+• Deteksi Episode Per-Seri & Anti-Duplikat: Daftar episode otomatis di-reset saat pindah judul seri lain dan disusun rapi tanpa duplikat episode.
+• Pilihan DNS & AdBlock Lebih Lengkap: Tambahan daftar filter bawaan (OISD, AdGuard, StevenBlack) serta dukungan DNS-over-HTTPS (DoH /dns-query) + custom endpoint.
+• Alat & Kustomisasi + IP Protection [Experiment]: Pengaturan Anti-Lag kini menyatu dengan fitur privasi baru (blokir kebocoran IP WebRTC, sembunyikan header WebView, dan opsi Custom Proxy).
+• Smart Stream Relay & Anti-Spam: Perbaikan pemutaran video pada proxy worker yang terblokir ISP/CORS serta pembatasan request otomatis agar tidak terkena blokir spam.
+• Real Loading Screen & Sync Platform: Layar pembuka kini langsung menjalankan optimasi di latar belakang, ditambah tombol Sync untuk memperbarui daftar sumber web kapan saja.
+
+Catatan: Beberapa penyesuaian minor akan terus disempurnakan di pembaruan berikutnya. Selamat menonton!
