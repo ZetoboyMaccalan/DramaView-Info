@@ -9,8 +9,11 @@ Baru Ditambahkan
 
 ✨ Tombol expand/collapse pada bagian opsi detail Mode Performa / Anti-Lag di menu Alat & Kustomisasi dengan kondisi awal default collapsed.
 
+✨ Fitur dari v2.4.2-beta: Quick Panel melayang untuk aksi cepat, Blokir Auto-Redirect Iklan, pilihan lokasi penyimpanan unduhan (Penyimpanan Internal atau SD Card via SAF), dan Terjemahan Web ke Bahasa Indonesia dengan opsi reset ke bahasa asli.
+
 Diperbarui
 🔥 Tata letak Halaman Unduhan dan menu Alat & Kustomisasi dibuat lebih ringkas agar tidak perlu scroll panjang saat mencari opsi atau memeriksa daftar episode/segmen.
+
 🔥 Kondisi awal seluruh menu/bagian expand dan collapse diseragamkan menjadi tertutup (collapsed) saat pertama kali dibuka.
 
 Masih Ada Bug / Catatan Uji Coba
