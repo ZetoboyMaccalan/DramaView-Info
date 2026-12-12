@@ -1,17 +1,17 @@
-DramaView v2.4 - Update & Penyegaran Fitur!
+DramaView v2.4.2-neo — Catatan Pembaruan
 
-Apa yang baru di versi v2.4:
-• Tampilan Lebih Lega & Rapi: Header atas kini lebih ringkas (logo DV menyatu dengan pemilih Web), tombol Refresh dipindah ke atas, ukuran teks lebih proporsional, dan menu pengaturan dikelompokkan agar tidak penuh sesak.
+Baru Ditambahkan
+✨ Tab Unduhan 3 bagian: Single Eps, Unduh Massal, dan Unduh/Segmen.
 
-• Halaman Unduhan & Batch Queue: Ikon baru di navbar bawah untuk membuka daftar video terdeteksi. Mendukung pilih banyak episode sekaligus dengan sistem antrean unduh berurutan (1 per 1 agar stabil dan aman dari limit server).
+✨ Pengelompokan Unduh Massal per kategori Platform - Judul Seri lengkap dengan checkbox pilih/batal semua episode di seri tersebut serta tombol expand/collapse (default collapsed).
 
-• Deteksi Episode Per-Seri & Anti-Duplikat: Daftar episode otomatis di-reset saat pindah judul seri lain dan disusun rapi tanpa duplikat episode.
-• Pilihan DNS & AdBlock Lebih Lengkap: Tambahan daftar filter bawaan (OISD, AdGuard, StevenBlack) serta dukungan DNS-over-HTTPS (DoH /dns-query) + custom endpoint.
+✨ Struktur Unduh/Segmen bertingkat (Kategori Seri -> Episode -> Daftar Segmen .ts) dengan checkbox kategori, tombol expand/collapse default collapsed di setiap tingkat, dan penggabungan segmen 1/1 menjadi satu file sesuai nama episode.
 
-• Alat & Kustomisasi + IP Protection [Experiment]: Pengaturan Anti-Lag kini menyatu dengan fitur privasi baru (blokir kebocoran IP WebRTC, sembunyikan header WebView, dan opsi Custom Proxy).
+✨ Tombol expand/collapse pada bagian opsi detail Mode Performa / Anti-Lag di menu Alat & Kustomisasi dengan kondisi awal default collapsed.
 
-• Smart Stream Relay & Anti-Spam: Perbaikan pemutaran video pada proxy worker yang terblokir ISP/CORS serta pembatasan request otomatis agar tidak terkena blokir spam.
+Diperbarui
+🔥 Tata letak Halaman Unduhan dan menu Alat & Kustomisasi dibuat lebih ringkas agar tidak perlu scroll panjang saat mencari opsi atau memeriksa daftar episode/segmen.
+🔥 Kondisi awal seluruh menu/bagian expand dan collapse diseragamkan menjadi tertutup (collapsed) saat pertama kali dibuka.
 
-• Real Loading Screen & Sync Platform: Layar pembuka kini langsung menjalankan optimasi di latar belakang, ditambah tombol Sync untuk memperbarui daftar sumber web kapan saja.
-
-Catatan: Beberapa penyesuaian minor akan terus disempurnakan di pembaruan berikutnya. Selamat menonton!
+Masih Ada Bug / Catatan Uji Coba
+🐞 Notifikasi pop-up saat segmen baru terdeteksi belum dimunculkan secara eksplisit untuk menghindari gangguan visual berulang selama streaming berlangsung.
