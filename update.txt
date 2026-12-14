@@ -31,8 +31,7 @@ Rilis pembaruan minor/hotfix **`v2.5.1-Hydrogen`** di atas baseline final **`v2.
 * 🎨 **Dialog Info Update & Pemberitahuan**
   * Kontras warna lebih tegas dengan kotak konten (*changelog*/*info box*) terpisah yang bisa di-*scroll*.
   * Dukungan pembacaan tag `[Version:...]` dan *rendering* Markdown penuh (`#`–`######`, **bold**, *italic*, ~~strikethrough~~, `` `inline code` ``, blok kode, *list*, *blockquote*, garis pemisah, tautan, dan tabel).
-* 📢 **Sistem Pemberitahuan Otomatis (`pemberitahuan.txt`) & Megaphone**
-  * Pengambilan pemberitahuan otomatis dari `pemberitahuan.txt` dengan urutan *popup* teratur (**Pemberitahuan** lebih dulu, lalu **Info Update**).
+* 📢 **Sistem Pemberitahuan Otomatis (`pemberitahuan`) & Megaphone**
   * Navigasi tab **`[Pemberitahuan]` | `[Info Update]`** pada menu **Megaphone**.
 * 🧹 **Histori Deteksi & Indikator Segmen**
   * Auto-reset histori video/stream terdeteksi saat berpindah ke kategori/platform yang berbeda (tanpa menghapus file unduhan yang sudah selesai).
