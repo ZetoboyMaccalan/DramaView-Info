@@ -1,20 +1,42 @@
-DramaView v2.4.2-neo — Catatan Pembaruan
+[Version:2.5.1-Hydrogen]
 
-Baru Ditambahkan
-✨ Tab Unduhan 3 bagian: Single Eps, Unduh Massal, dan Unduh/Segmen.
+# 🚀 DramaView — Catatan Pembaruan (`v2.5.1-Hydrogen` & `v2.5-Hydrogen`)
 
-✨ Pengelompokan Unduh Massal per kategori Platform - Judul Seri lengkap dengan checkbox pilih/batal semua episode di seri tersebut serta tombol expand/collapse (default collapsed).
+Rilis pembaruan minor/hotfix **`v2.5.1-Hydrogen`** di atas baseline final **`v2.5-Hydrogen`**, membawa perbaikan transkrip audio anti-pause, kustomisasi subtitle, opsi anti-lag & booster, serta penyempurnaan UI, histori deteksi, dan sistem pemberitahuan.
 
-✨ Struktur Unduh/Segmen bertingkat (Kategori Seri -> Episode -> Daftar Segmen .ts) dengan checkbox kategori, tombol expand/collapse default collapsed di setiap tingkat, dan penggabungan segmen 1/1 menjadi satu file sesuai nama episode.
+---
 
-✨ Tombol expand/collapse pada bagian opsi detail Mode Performa / Anti-Lag di menu Alat & Kustomisasi dengan kondisi awal default collapsed.
+## ⚡ Pembaruan & Hotfix di `v2.5.1-Hydrogen`
 
-✨ Fitur dari v2.4.2-beta: Quick Panel melayang untuk aksi cepat, Blokir Auto-Redirect Iklan, pilihan lokasi penyimpanan unduhan (Penyimpanan Internal atau SD Card via SAF), dan Terjemahan Web ke Bahasa Indonesia dengan opsi reset ke bahasa asli.
+* 🎬 **Hotfix Audio Transcript & Translate (Anti-Pause)**
+  * Menyingkirkan ketergantungan pada *live audio stream* yang memicu *pause* berulang saat video diputar, sehingga transkripsi jadi subtitle/teks dan terjemahannya berjalan tanpa mengganggu *playback*.
+* 💬 **Kustomisasi Subtitle Terjemahan**
+  * Sakelar **ON/OFF** tampilan subtitle terjemahan.
+  * Pilihan **Posisi Subtitle** (**Atas**, **Agak Atas**, atau **Bawah**) dan pengaturan **Background Opacity**.
+* 🛡️ **Tools Anti-Lag & Booster (Masing-Masing Bisa ON/OFF)**
+  * **Fast Startup Booster**: mempercepat kesiapan awal aplikasi saat dibuka.
+  * **Stream Smoothness / Anti-Lag**: meredam beban *script*/animasi berlebih saat *streaming*.
+  * **Cache & Memory Trim**: membersihkan *cache* sementara dan melepas memori berlebih.
+  * **Low-Overhead Rendering**: mengurangi beban render visual saat pemutaran berlangsung.
+* 🚫 **Penyesuaian Platform & Proteksi**
+  * Menghapus *popup* dialog pemberitahuan khusus di **DramaFren Shortmax**.
+  * Mengatur **Blokir Auto-Redirect** agar **aktif (`ON`) secara default**.
 
-Diperbarui
-🔥 Tata letak Halaman Unduhan dan menu Alat & Kustomisasi dibuat lebih ringkas agar tidak perlu scroll panjang saat mencari opsi atau memeriksa daftar episode/segmen.
+---
 
-🔥 Kondisi awal seluruh menu/bagian expand dan collapse diseragamkan menjadi tertutup (collapsed) saat pertama kali dibuka.
+## 📦 Pembaruan di `v2.5-Hydrogen`
 
-Masih Ada Bug / Catatan Uji Coba
-🐞 Notifikasi pop-up saat segmen baru terdeteksi belum dimunculkan secara eksplisit untuk menghindari gangguan visual berulang selama streaming berlangsung.
+* 📜 **Dropdown List Source Lebih Ringkas**
+  * Batas tampilan awal sekitar **4–5 item** dengan *scroll* di dalam daftar agar tombol tambah web kustom, *refresh*, dan kontrol lain tetap mudah dijangkau.
+* 🎨 **Dialog Info Update & Pemberitahuan**
+  * Kontras warna lebih tegas dengan kotak konten (*changelog*/*info box*) terpisah yang bisa di-*scroll*.
+  * Dukungan pembacaan tag `[Version:...]` dan *rendering* Markdown penuh (`#`–`######`, **bold**, *italic*, ~~strikethrough~~, `` `inline code` ``, blok kode, *list*, *blockquote*, garis pemisah, tautan, dan tabel).
+* 📢 **Sistem Pemberitahuan Otomatis (`pemberitahuan.txt`) & Megaphone**
+  * Pengambilan pemberitahuan otomatis dari `pemberitahuan.txt` dengan urutan *popup* teratur (**Pemberitahuan** lebih dulu, lalu **Info Update**).
+  * Navigasi tab **`[Pemberitahuan]` | `[Info Update]`** pada menu **Megaphone**.
+* 🧹 **Histori Deteksi & Indikator Segmen**
+  * Auto-reset histori video/stream terdeteksi saat berpindah ke kategori/platform yang berbeda (tanpa menghapus file unduhan yang sudah selesai).
+  * Tombol **Clear History Download** di halaman unduhan dengan konfirmasi singkat.
+  * Perbaikan pemicu ikon/indikator notifikasi saat stream segmen (`.ts` / `video/mp2t`) terdeteksi.
+* 🎙️ **Audio Transcript & Translate (Baseline Fix)**
+  * Beralih dari perekaman audio layar ke alur pengambilan audio lalu transkripsi teks/subtitle dan terjemahan.
