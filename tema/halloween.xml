@@ -1,15 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
 <theme>
     <key>halloween</key>
-    <name>Halloween Night</name>
+    <name>Spooky Cute Halloween</name>
     <primaryColor>#EA580C</primaryColor>
     <accentColor>#A855F7</accentColor>
-    <headerBg>#1A1226</headerBg>
-    <surfaceBg>#120D1B</surfaceBg>
-    <cardStroke>#4C1D95</cardStroke>
+    <headerBg>#1E122B</headerBg>
+    <surfaceBg>#140D1F</surfaceBg>
+    <cardStroke>#4C2A6E</cardStroke>
     <badgeText>Spooky Night</badgeText>
     <badgeIcon>pumpkin</badgeIcon>
     <overlayEnabled>true</overlayEnabled>
-    <overlayType>spooky_mist</overlayType>
-    <overlayAlpha>0.09</overlayAlpha>
-    <overlayTint>#FB923C</overlayTint>
+    <overlayType>halloween</overlayType>
+    <overlayAlpha>0.12</overlayAlpha>
+    <overlayTint>#A855F7</overlayTint>
+    <decorationTheme>halloween</decorationTheme>
+    <animationPreset>chibi_spooky_swoop</animationPreset>
+    <animationSpeed>1.12</animationSpeed>
+    <bounceIntensity>1.25</bounceIntensity>
+    <ornaments>
+        <ornament kind="halloween_web" placement="TOP_LEFT" xFraction="0.03" yFraction="0.00" sizeDp="58" alpha="0.84" animationStyle="HANGING_SWAY" rotationDeg="4" translationXDp="2" translationYDp="2" scalePulse="0.04" durationMs="3100" delayMs="0" />
+        <ornament kind="halloween_bat" placement="TOP_LEFT" xFraction="0.22" yFraction="0.05" sizeDp="38" alpha="0.92" animationStyle="FLUTTER_SWOOP" rotationDeg="16" translationXDp="16" translationYDp="10" scalePulse="0.14" durationMs="1950" delayMs="180" />
+        <ornament kind="halloween_ghost" placement="TOP_RIGHT" xFraction="0.89" yFraction="0.03" sizeDp="46" alpha="0.94" animationStyle="CUTE_BOBBING" rotationDeg="9" translationXDp="8" translationYDp="12" scalePulse="0.11" durationMs="2150" delayMs="250" />
+        <ornament kind="halloween_bat" placement="FLOATING_TOP" xFraction="0.68" yFraction="0.07" sizeDp="32" alpha="0.88" animationStyle="FLUTTER_SWOOP" rotationDeg="18" translationXDp="14" translationYDp="9" scalePulse="0.14" durationMs="1850" delayMs="520" />
+        <ornament kind="halloween_pumpkin" placement="BOTTOM_LEFT" xFraction="0.08" yFraction="0.83" sizeDp="46" alpha="0.95" animationStyle="CUTE_BOBBING" rotationDeg="8" translationXDp="4" translationYDp="9" scalePulse="0.12" durationMs="2250" delayMs="100" />
+        <ornament kind="halloween_ghost" placement="LEFT_EDGE" xFraction="0.06" yFraction="0.44" sizeDp="36" alpha="0.85" animationStyle="CUTE_BOBBING" rotationDeg="10" translationXDp="7" translationYDp="11" scalePulse="0.10" durationMs="2450" delayMs="480" />
+        <ornament kind="halloween_bat" placement="RIGHT_EDGE" xFraction="0.92" yFraction="0.40" sizeDp="34" alpha="0.86" animationStyle="FLUTTER_SWOOP" rotationDeg="15" translationXDp="12" translationYDp="10" scalePulse="0.12" durationMs="2050" delayMs="340" />
+        <ornament kind="halloween_pumpkin" placement="BOTTOM_RIGHT" xFraction="0.91" yFraction="0.84" sizeDp="38" alpha="0.90" animationStyle="CUTE_BOBBING" rotationDeg="7" translationXDp="5" translationYDp="8" scalePulse="0.11" durationMs="2400" delayMs="620" />
+    </ornaments>
 </theme>
