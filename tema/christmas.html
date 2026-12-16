@@ -9,79 +9,70 @@
   <meta name="dv-badge-icon" content="snowflake" />
   <meta name="dv-primary-color" content="#B91C1C" />
   <meta name="dv-accent-color" content="#34D399" />
-  <meta name="dv-header-bg" content="linear-gradient(135deg, #7F1D1D 0%, #B91C1C 50%, #DC2626 100%)" />
-  <meta name="dv-card-bg" content="#1C1917" />
-  <meta name="dv-text-color" content="#FAFAF9" />
-  <title>Christmas Theme - DramaView</title>
+  <meta name="dv-header-bg" content="#1E1B2E" />
+  <meta name="dv-surface-bg" content="#141824" />
+  <meta name="dv-card-stroke" content="#3B2F4A" />
+  <title>Christmas Joy</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0C0A09;
-      color: #FAFAF9;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
+    :root {
+      --dv-safe-top: 0px;
+      --dv-safe-bottom: 0px;
+      --dv-safe-left: 0px;
+      --dv-safe-right: 0px;
+      --dv-scale: 1;
     }
-    .preview {
-      max-width: 360px;
-      width: 100%;
-      background: #1C1917;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+      background: transparent; pointer-events: none !important; user-select: none !important;
     }
-    .header {
-      background: linear-gradient(135deg, #7F1D1D 0%, #B91C1C 50%, #DC2626 100%);
-      padding: 20px;
-      text-align: center;
+    * { pointer-events: none !important; user-select: none !important; }
+    .dv-layer { position: fixed; inset: 0; overflow: hidden; }
+    .dv-frost {
+      position: absolute; top: 0; left: 0; right: 0; height: calc(96px * var(--dv-scale));
+      background: linear-gradient(180deg, rgba(226, 232, 240, 0.14), rgba(185, 28, 28, 0.05) 60%, transparent);
     }
-    .header h1 { font-size: 1.25rem; font-weight: 700; }
-    .header p { opacity: 0.9; font-size: 0.875rem; margin-top: 4px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.15);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      margin-top: 12px;
+    .dv-flake {
+      position: absolute; top: -12px; border-radius: 50%;
+      background: rgba(248, 250, 252, 0.85);
+      will-change: transform, opacity;
+      animation: dv-snow var(--dur, 7.5s) linear infinite;
     }
-    .content { padding: 20px; }
-    .card {
-      background: #292524;
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
+    @keyframes dv-snow {
+      0% { transform: translate3d(0, 0, 0); opacity: 0; }
+      12% { opacity: 0.72; }
+      85% { opacity: 0.55; }
+      100% { transform: translate3d(14px, 92vh, 0); opacity: 0; }
     }
-    .card h3 { font-size: 0.95rem; margin-bottom: 4px; }
-    .card p { font-size: 0.8rem; opacity: 0.7; }
+    html[data-orientation="landscape"] .dv-flake { opacity: 0.48; }
+    html.dv-paused *, html[data-reduce-motion="true"] * { animation-play-state: paused !important; }
   </style>
 </head>
 <body>
-  <div class="preview">
-    <div class="header">
-      <h1>Christmas Joy</h1>
-      <p>Season of giving & warmth</p>
-      <div class="badge">
-        <span>❄️</span>
-        <span>Christmas</span>
-      </div>
-    </div>
-    <div class="content">
-      <div class="card">
-        <h3>Featured Drama</h3>
-        <p>Winter special selection</p>
-      </div>
-      <div class="card">
-        <h3>Holiday Picks</h3>
-        <p>Warm stories for cold nights</p>
-      </div>
-    </div>
+  <div class="dv-layer" aria-hidden="true">
+    <div class="dv-frost"></div>
+    <div id="dv-snow"></div>
   </div>
+  <script>
+    (function () {
+      var snow = document.getElementById('dv-snow');
+      function render(m) {
+        var count = Math.min(20, Math.max(5, (m && m.particleBudget) || 12));
+        var scale = (m && m.scale) || 1;
+        snow.innerHTML = '';
+        for (var i = 0; i < count; i++) {
+          var f = document.createElement('span');
+          f.className = 'dv-flake';
+          var sz = (3.5 + (i % 4) * 1.4) * scale;
+          f.style.width = sz + 'px'; f.style.height = sz + 'px';
+          f.style.left = ((i * 29 + 5) % 96) + '%';
+          f.style.setProperty('--dur', (6.2 + (i % 5) * 1.2) + 's');
+          f.style.animationDelay = (-i * 0.9) + 's';
+          snow.appendChild(f);
+        }
+      }
+      render(window.__dvThemeMetrics || {});
+      window.addEventListener('dv:theme-layout', function (e) { render(e.detail || {}); });
+    })();
+  </script>
 </body>
 </html>
