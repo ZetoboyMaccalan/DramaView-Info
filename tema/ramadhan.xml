@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <theme>
     <key>ramadhan</key>
     <name>Ramadhan Mubarak</name>
@@ -9,7 +10,22 @@
     <badgeText>Ramadhan Edition</badgeText>
     <badgeIcon>crescent_star</badgeIcon>
     <overlayEnabled>true</overlayEnabled>
-    <overlayType>lantern_glow</overlayType>
-    <overlayAlpha>0.08</overlayAlpha>
+    <overlayType>ramadhan</overlayType>
+    <overlayAlpha>0.11</overlayAlpha>
     <overlayTint>#FBBF24</overlayTint>
+    <decorationTheme>ramadhan</decorationTheme>
+    <animationPreset>lantern_glow_bouncy</animationPreset>
+    <animationSpeed>1.05</animationSpeed>
+    <bounceIntensity>1.15</bounceIntensity>
+    <ornaments>
+        <ornament kind="ramadhan_lantern" placement="TOP_LEFT" xFraction="0.06" yFraction="0.00" sizeDp="48" alpha="0.95" animationStyle="HANGING_SWAY" rotationDeg="10" translationXDp="3" translationYDp="4" scalePulse="0.06" durationMs="2400" delayMs="0" />
+        <ornament kind="ramadhan_moon" placement="TOP_RIGHT" xFraction="0.92" yFraction="0.01" sizeDp="46" alpha="0.96" animationStyle="CUTE_BOBBING" rotationDeg="7" translationXDp="4" translationYDp="8" scalePulse="0.09" durationMs="2700" delayMs="200" />
+        <ornament kind="ramadhan_lantern" placement="TOP_RIGHT" xFraction="0.77" yFraction="0.00" sizeDp="36" alpha="0.90" animationStyle="HANGING_SWAY" rotationDeg="12" translationXDp="3" translationYDp="3" scalePulse="0.05" durationMs="2200" delayMs="450" />
+        <ornament kind="star_sparkle" placement="FLOATING_TOP" xFraction="0.23" yFraction="0.05" sizeDp="22" alpha="0.88" animationStyle="TWINKLE_BURST" rotationDeg="18" translationXDp="3" translationYDp="5" scalePulse="0.22" durationMs="1850" delayMs="150" />
+        <ornament kind="star_sparkle" placement="FLOATING_TOP" xFraction="0.54" yFraction="0.04" sizeDp="20" alpha="0.84" animationStyle="TWINKLE_BURST" rotationDeg="20" translationXDp="2" translationYDp="4" scalePulse="0.20" durationMs="2050" delayMs="520" />
+        <ornament kind="star_sparkle" placement="LEFT_EDGE" xFraction="0.05" yFraction="0.34" sizeDp="24" alpha="0.78" animationStyle="TWINKLE_BURST" rotationDeg="16" translationXDp="4" translationYDp="6" scalePulse="0.18" durationMs="2350" delayMs="360" />
+        <ornament kind="ramadhan_lantern" placement="RIGHT_EDGE" xFraction="0.94" yFraction="0.38" sizeDp="34" alpha="0.84" animationStyle="HANGING_SWAY" rotationDeg="9" translationXDp="3" translationYDp="6" scalePulse="0.06" durationMs="2600" delayMs="640" />
+        <ornament kind="star_sparkle" placement="BOTTOM_LEFT" xFraction="0.07" yFraction="0.84" sizeDp="24" alpha="0.80" animationStyle="CUTE_BOBBING" rotationDeg="12" translationXDp="5" translationYDp="7" scalePulse="0.16" durationMs="2300" delayMs="280" />
+        <ornament kind="ramadhan_moon" placement="BOTTOM_RIGHT" xFraction="0.91" yFraction="0.82" sizeDp="32" alpha="0.82" animationStyle="CUTE_BOBBING" rotationDeg="8" translationXDp="4" translationYDp="7" scalePulse="0.09" durationMs="2850" delayMs="440" />
+    </ornaments>
 </theme>
