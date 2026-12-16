@@ -1,15 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
 <theme>
     <key>idul_fitri</key>
-    <name>Eid Mubarak</name>
+    <name>Idul Fitri Mubarak</name>
     <primaryColor>#15803D</primaryColor>
-    <accentColor>#FDE047</accentColor>
+    <accentColor>#FACC15</accentColor>
     <headerBg>#0B2E1E</headerBg>
-    <surfaceBg>#091F16</surfaceBg>
-    <cardStroke>#22543D</cardStroke>
+    <surfaceBg>#0E1F17</surfaceBg>
+    <cardStroke>#226B45</cardStroke>
     <badgeText>Idul Fitri</badgeText>
     <badgeIcon>ketupat</badgeIcon>
     <overlayEnabled>true</overlayEnabled>
-    <overlayType>ketupat_glow</overlayType>
-    <overlayAlpha>0.08</overlayAlpha>
-    <overlayTint>#FDE047</overlayTint>
+    <overlayType>idul_fitri</overlayType>
+    <overlayAlpha>0.11</overlayAlpha>
+    <overlayTint>#FACC15</overlayTint>
+    <decorationTheme>idul_fitri</decorationTheme>
+    <animationPreset>ketupat_joyful_bounce</animationPreset>
+    <animationSpeed>1.10</animationSpeed>
+    <bounceIntensity>1.20</bounceIntensity>
+    <ornaments>
+        <ornament kind="ketupat" placement="TOP_LEFT" xFraction="0.07" yFraction="0.00" sizeDp="48" alpha="0.95" animationStyle="HANGING_SWAY" rotationDeg="11" translationXDp="4" translationYDp="5" scalePulse="0.08" durationMs="2250" delayMs="0" />
+        <ornament kind="eid_lantern" placement="TOP_RIGHT" xFraction="0.92" yFraction="0.00" sizeDp="46" alpha="0.94" animationStyle="HANGING_SWAY" rotationDeg="10" translationXDp="3" translationYDp="4" scalePulse="0.07" durationMs="2450" delayMs="250" />
+        <ornament kind="ketupat" placement="TOP_RIGHT" xFraction="0.76" yFraction="0.01" sizeDp="36" alpha="0.88" animationStyle="CUTE_BOBBING" rotationDeg="9" translationXDp="5" translationYDp="7" scalePulse="0.10" durationMs="2100" delayMs="500" />
+        <ornament kind="confetti_star" placement="FLOATING_TOP" xFraction="0.28" yFraction="0.05" sizeDp="24" alpha="0.88" animationStyle="TWINKLE_BURST" rotationDeg="24" translationXDp="4" translationYDp="6" scalePulse="0.24" durationMs="1750" delayMs="120" />
+        <ornament kind="confetti_star" placement="FLOATING_TOP" xFraction="0.56" yFraction="0.04" sizeDp="22" alpha="0.85" animationStyle="TWINKLE_BURST" rotationDeg="22" translationXDp="5" translationYDp="5" scalePulse="0.22" durationMs="1950" delayMs="400" />
+        <ornament kind="eid_lantern" placement="LEFT_EDGE" xFraction="0.05" yFraction="0.36" sizeDp="32" alpha="0.82" animationStyle="CUTE_BOBBING" rotationDeg="7" translationXDp="4" translationYDp="8" scalePulse="0.08" durationMs="2550" delayMs="340" />
+        <ornament kind="confetti_star" placement="RIGHT_EDGE" xFraction="0.94" yFraction="0.42" sizeDp="26" alpha="0.82" animationStyle="TWINKLE_BURST" rotationDeg="20" translationXDp="4" translationYDp="6" scalePulse="0.20" durationMs="2000" delayMs="580" />
+        <ornament kind="ketupat" placement="BOTTOM_LEFT" xFraction="0.08" yFraction="0.84" sizeDp="38" alpha="0.86" animationStyle="CUTE_BOBBING" rotationDeg="10" translationXDp="5" translationYDp="8" scalePulse="0.10" durationMs="2350" delayMs="190" />
+        <ornament kind="confetti_star" placement="BOTTOM_RIGHT" xFraction="0.91" yFraction="0.83" sizeDp="28" alpha="0.85" animationStyle="TWINKLE_BURST" rotationDeg="25" translationXDp="4" translationYDp="7" scalePulse="0.22" durationMs="1850" delayMs="480" />
+    </ornaments>
 </theme>
