@@ -1,41 +1,8 @@
-[Version:2.5.1-Hydrogen]
+# Update Log: DramaView
 
-# 🚀 DramaView — Catatan Pembaruan (`v2.5.1-Hydrogen` & `v2.5-Hydrogen`)
+## `v2.5.3-Helium`
 
-Rilis pembaruan minor/hotfix **`v2.5.1-Hydrogen`** di atas baseline final **`v2.5-Hydrogen`**, membawa perbaikan transkrip audio anti-pause, kustomisasi subtitle, opsi anti-lag & booster, serta penyempurnaan UI, histori deteksi, dan sistem pemberitahuan.
-
----
-
-## ⚡ Pembaruan & Hotfix di `v2.5.1-Hydrogen`
-
-* 🎬 **Hotfix Audio Transcript & Translate (Anti-Pause)**
-  * Menyingkirkan ketergantungan pada *live audio stream* yang memicu *pause* berulang saat video diputar, sehingga transkripsi jadi subtitle/teks dan terjemahannya berjalan tanpa mengganggu *playback*.
-* 💬 **Kustomisasi Subtitle Terjemahan**
-  * Sakelar **ON/OFF** tampilan subtitle terjemahan.
-  * Pilihan **Posisi Subtitle** (**Atas**, **Agak Atas**, atau **Bawah**) dan pengaturan **Background Opacity**.
-* 🛡️ **Tools Anti-Lag & Booster (Masing-Masing Bisa ON/OFF)**
-  * **Fast Startup Booster**: mempercepat kesiapan awal aplikasi saat dibuka.
-  * **Stream Smoothness / Anti-Lag**: meredam beban *script*/animasi berlebih saat *streaming*.
-  * **Cache & Memory Trim**: membersihkan *cache* sementara dan melepas memori berlebih.
-  * **Low-Overhead Rendering**: mengurangi beban render visual saat pemutaran berlangsung.
-* 🚫 **Penyesuaian Platform & Proteksi**
-  * Menghapus *popup* dialog pemberitahuan khusus di **DramaFren Shortmax**.
-  * Mengatur **Blokir Auto-Redirect** agar **aktif (`ON`) secara default**.
-
----
-
-## 📦 Pembaruan di `v2.5-Hydrogen`
-
-* 📜 **Dropdown List Source Lebih Ringkas**
-  * Batas tampilan awal sekitar **4–5 item** dengan *scroll* di dalam daftar agar tombol tambah web kustom, *refresh*, dan kontrol lain tetap mudah dijangkau.
-* 🎨 **Dialog Info Update & Pemberitahuan**
-  * Kontras warna lebih tegas dengan kotak konten (*changelog*/*info box*) terpisah yang bisa di-*scroll*.
-  * Dukungan pembacaan tag `[Version:...]` dan *rendering* Markdown penuh (`#`–`######`, **bold**, *italic*, ~~strikethrough~~, `` `inline code` ``, blok kode, *list*, *blockquote*, garis pemisah, tautan, dan tabel).
-* 📢 **Sistem Pemberitahuan Otomatis (`pemberitahuan`) & Megaphone**
-  * Navigasi tab **`[Pemberitahuan]` | `[Info Update]`** pada menu **Megaphone**.
-* 🧹 **Histori Deteksi & Indikator Segmen**
-  * Auto-reset histori video/stream terdeteksi saat berpindah ke kategori/platform yang berbeda (tanpa menghapus file unduhan yang sudah selesai).
-  * Tombol **Clear History Download** di halaman unduhan dengan konfirmasi singkat.
-  * Perbaikan pemicu ikon/indikator notifikasi saat stream segmen (`.ts` / `video/mp2t`) terdeteksi.
-* 🎙️ **Audio Transcript & Translate (Baseline Fix)**
-  * Beralih dari perekaman audio layar ke alur pengambilan audio lalu transkripsi teks/subtitle dan terjemahan.
+* Penambahan **`adblock`** built-in & raw
+* Penambahan dan optimasi *script loader* dalam *tools*
+* Memperbarui beberapa UI yang tidak konsisten
+* Perapihan tampilan UI *tools* agar lebih *compact* dan konsisten
