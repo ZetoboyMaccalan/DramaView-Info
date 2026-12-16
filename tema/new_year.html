@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="dv-key" content="new_year" />
+  <meta name="dv-name" content="New Year Celebration" />
+  <meta name="dv-badge-text" content="New Year" />
+  <meta name="dv-badge-icon" content="sparkles" />
+  <meta name="dv-primary-color" content="#7C3AED" />
+  <meta name="dv-accent-color" content="#FBBF24" />
+  <meta name="dv-header-bg" content="linear-gradient(135deg, #4C1D95 0%, #6D28D9 50%, #7C3AED 100%)" />
+  <meta name="dv-card-bg" content="#1C1917" />
+  <meta name="dv-text-color" content="#FAFAF9" />
+  <title>New Year Theme - DramaView</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0C0A09;
+      color: #FAFAF9;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .preview {
+      max-width: 360px;
+      width: 100%;
+      background: #1C1917;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+    }
+    .header {
+      background: linear-gradient(135deg, #4C1D95 0%, #6D28D9 50%, #7C3AED 100%);
+      padding: 20px;
+      text-align: center;
+    }
+    .header h1 { font-size: 1.25rem; font-weight: 700; }
+    .header p { opacity: 0.9; font-size: 0.875rem; margin-top: 4px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.15);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      margin-top: 12px;
+    }
+    .content { padding: 20px; }
+    .card {
+      background: #292524;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .card h3 { font-size: 0.95rem; margin-bottom: 4px; }
+    .card p { font-size: 0.8rem; opacity: 0.7; }
+  </style>
+</head>
+<body>
+  <div class="preview">
+    <div class="header">
+      <h1>New Year</h1>
+      <p>Celebrate a fresh start</p>
+      <div class="badge">
+        <span>✨</span>
+        <span>New Year</span>
+      </div>
+    </div>
+    <div class="content">
+      <div class="card">
+        <h3>Featured Drama</h3>
+        <p>New Year special selection</p>
+      </div>
+      <div class="card">
+        <h3>Party Picks</h3>
+        <p>Stories to welcome the year</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
