@@ -1,15 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
 <theme>
     <key>new_year</key>
     <name>Happy New Year</name>
-    <primaryColor>#2563EB</primaryColor>
-    <accentColor>#FACC15</accentColor>
-    <headerBg>#111827</headerBg>
-    <surfaceBg>#0B1120</surfaceBg>
-    <cardStroke>#374151</cardStroke>
+    <primaryColor>#6366F1</primaryColor>
+    <accentColor>#FDE047</accentColor>
+    <headerBg>#141736</headerBg>
+    <surfaceBg>#0D1028</surfaceBg>
+    <cardStroke>#312E81</cardStroke>
     <badgeText>New Year</badgeText>
     <badgeIcon>fireworks</badgeIcon>
     <overlayEnabled>true</overlayEnabled>
-    <overlayType>fireworks</overlayType>
-    <overlayAlpha>0.08</overlayAlpha>
-    <overlayTint>#FACC15</overlayTint>
+    <overlayType>new_year</overlayType>
+    <overlayAlpha>0.11</overlayAlpha>
+    <overlayTint>#FDE047</overlayTint>
+    <decorationTheme>new_year</decorationTheme>
+    <animationPreset>firework_party_burst</animationPreset>
+    <animationSpeed>1.15</animationSpeed>
+    <bounceIntensity>1.25</bounceIntensity>
+    <ornaments>
+        <ornament kind="firework_burst" placement="TOP_LEFT" xFraction="0.10" yFraction="0.03" sizeDp="52" alpha="0.95" animationStyle="TWINKLE_BURST" rotationDeg="24" translationXDp="3" translationYDp="4" scalePulse="0.28" durationMs="1700" delayMs="0" />
+        <ornament kind="firework_burst" placement="TOP_RIGHT" xFraction="0.89" yFraction="0.04" sizeDp="50" alpha="0.95" animationStyle="TWINKLE_BURST" rotationDeg="24" translationXDp="3" translationYDp="4" scalePulse="0.28" durationMs="1850" delayMs="380" />
+        <ornament kind="party_popper" placement="TOP_LEFT" xFraction="0.27" yFraction="0.02" sizeDp="36" alpha="0.90" animationStyle="CUTE_BOBBING" rotationDeg="14" translationXDp="5" translationYDp="7" scalePulse="0.14" durationMs="2100" delayMs="210" />
+        <ornament kind="star_sparkle" placement="FLOATING_TOP" xFraction="0.54" yFraction="0.05" sizeDp="26" alpha="0.88" animationStyle="TWINKLE_BURST" rotationDeg="28" translationXDp="4" translationYDp="5" scalePulse="0.24" durationMs="1600" delayMs="490" />
+        <ornament kind="confetti_star" placement="LEFT_EDGE" xFraction="0.06" yFraction="0.38" sizeDp="28" alpha="0.85" animationStyle="FLUTTER_SWOOP" rotationDeg="25" translationXDp="10" translationYDp="16" scalePulse="0.18" durationMs="2800" delayMs="280" />
+        <ornament kind="firework_burst" placement="RIGHT_EDGE" xFraction="0.93" yFraction="0.42" sizeDp="40" alpha="0.86" animationStyle="TWINKLE_BURST" rotationDeg="22" translationXDp="4" translationYDp="5" scalePulse="0.25" durationMs="1900" delayMs="620" />
+        <ornament kind="party_popper" placement="BOTTOM_LEFT" xFraction="0.08" yFraction="0.84" sizeDp="40" alpha="0.90" animationStyle="CUTE_BOBBING" rotationDeg="12" translationXDp="5" translationYDp="8" scalePulse="0.14" durationMs="2200" delayMs="140" />
+        <ornament kind="firework_burst" placement="BOTTOM_RIGHT" xFraction="0.90" yFraction="0.83" sizeDp="44" alpha="0.90" animationStyle="TWINKLE_BURST" rotationDeg="26" translationXDp="3" translationYDp="6" scalePulse="0.26" durationMs="1750" delayMs="430" />
+    </ornaments>
 </theme>
