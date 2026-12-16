@@ -4,84 +4,69 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="dv-key" content="new_year" />
-  <meta name="dv-name" content="New Year Celebration" />
+  <meta name="dv-name" content="Happy New Year" />
   <meta name="dv-badge-text" content="New Year" />
-  <meta name="dv-badge-icon" content="sparkles" />
-  <meta name="dv-primary-color" content="#7C3AED" />
-  <meta name="dv-accent-color" content="#FBBF24" />
-  <meta name="dv-header-bg" content="linear-gradient(135deg, #4C1D95 0%, #6D28D9 50%, #7C3AED 100%)" />
-  <meta name="dv-card-bg" content="#1C1917" />
-  <meta name="dv-text-color" content="#FAFAF9" />
-  <title>New Year Theme - DramaView</title>
+  <meta name="dv-badge-icon" content="fireworks" />
+  <meta name="dv-primary-color" content="#2563EB" />
+  <meta name="dv-accent-color" content="#F59E0B" />
+  <meta name="dv-header-bg" content="#0F172A" />
+  <meta name="dv-surface-bg" content="#0B1120" />
+  <meta name="dv-card-stroke" content="#26395E" />
+  <title>Happy New Year</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0C0A09;
-      color: #FAFAF9;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
+    :root { --dv-safe-top: 0px; --dv-scale: 1; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+      background: transparent; pointer-events: none !important; user-select: none !important;
     }
-    .preview {
-      max-width: 360px;
-      width: 100%;
-      background: #1C1917;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+    * { pointer-events: none !important; user-select: none !important; }
+    .dv-layer { position: fixed; inset: 0; overflow: hidden; }
+    .dv-sky {
+      position: absolute; top: 0; left: 0; right: 0; height: calc(105px * var(--dv-scale));
+      background: linear-gradient(180deg, rgba(245, 158, 11, 0.14), rgba(37, 99, 235, 0.05) 65%, transparent);
     }
-    .header {
-      background: linear-gradient(135deg, #4C1D95 0%, #6D28D9 50%, #7C3AED 100%);
-      padding: 20px;
-      text-align: center;
+    .dv-confetti {
+      position: absolute; top: -10px; border-radius: 2px;
+      will-change: transform, opacity;
+      animation: dv-fall var(--dur, 6.2s) linear infinite;
     }
-    .header h1 { font-size: 1.25rem; font-weight: 700; }
-    .header p { opacity: 0.9; font-size: 0.875rem; margin-top: 4px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.15);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      margin-top: 12px;
+    @keyframes dv-fall {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+      12% { opacity: 0.78; }
+      85% { opacity: 0.6; }
+      100% { transform: translate3d(-10px, 88vh, 0) rotate(220deg); opacity: 0; }
     }
-    .content { padding: 20px; }
-    .card {
-      background: #292524;
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
-    }
-    .card h3 { font-size: 0.95rem; margin-bottom: 4px; }
-    .card p { font-size: 0.8rem; opacity: 0.7; }
+    html.dv-paused *, html[data-reduce-motion="true"] * { animation-play-state: paused !important; }
   </style>
 </head>
 <body>
-  <div class="preview">
-    <div class="header">
-      <h1>New Year</h1>
-      <p>Celebrate a fresh start</p>
-      <div class="badge">
-        <span>✨</span>
-        <span>New Year</span>
-      </div>
-    </div>
-    <div class="content">
-      <div class="card">
-        <h3>Featured Drama</h3>
-        <p>New Year special selection</p>
-      </div>
-      <div class="card">
-        <h3>Party Picks</h3>
-        <p>Stories to welcome the year</p>
-      </div>
-    </div>
+  <div class="dv-layer" aria-hidden="true">
+    <div class="dv-sky"></div>
+    <div id="dv-confetti-box"></div>
   </div>
+  <script>
+    (function () {
+      var box = document.getElementById('dv-confetti-box');
+      var palette = ['#FBBF24', '#38BDF8', '#34D399', '#F472B6'];
+      function render(m) {
+        var count = Math.min(18, Math.max(5, (m && m.particleBudget) || 12));
+        var scale = (m && m.scale) || 1;
+        box.innerHTML = '';
+        for (var i = 0; i < count; i++) {
+          var c = document.createElement('span');
+          c.className = 'dv-confetti';
+          c.style.width = (5 * scale) + 'px';
+          c.style.height = (8 * scale) + 'px';
+          c.style.background = palette[i % palette.length];
+          c.style.left = ((i * 27 + 6) % 94) + '%';
+          c.style.setProperty('--dur', (5.4 + (i % 4) * 1.1) + 's');
+          c.style.animationDelay = (-i * 0.75) + 's';
+          box.appendChild(c);
+        }
+      }
+      render(window.__dvThemeMetrics || {});
+      window.addEventListener('dv:theme-layout', function (e) { render(e.detail || {}); });
+    })();
+  </script>
 </body>
 </html>
