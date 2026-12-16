@@ -11,22 +11,22 @@
     <badgeIcon>snowflake</badgeIcon>
     <overlayEnabled>true</overlayEnabled>
     <overlayType>christmas</overlayType>
-    <overlayAlpha>0.11</overlayAlpha>
+    <overlayAlpha>0.09</overlayAlpha>
     <overlayTint>#38BDF8</overlayTint>
     <decorationTheme>christmas</decorationTheme>
-    <animationPreset>snow_and_garland_bouncy</animationPreset>
-    <animationSpeed>1.05</animationSpeed>
-    <bounceIntensity>1.15</bounceIntensity>
+    <animationPreset>snow_and_garland_gentle</animationPreset>
+    <animationSpeed>0.85</animationSpeed>
+    <bounceIntensity>0.55</bounceIntensity>
     <ornaments>
-        <ornament kind="christmas_lights" placement="TOP_LEFT" xFraction="0.15" yFraction="0.00" sizeDp="66" alpha="0.95" animationStyle="TWINKLE_BURST" rotationDeg="3" translationXDp="2" translationYDp="2" scalePulse="0.06" durationMs="1600" delayMs="0" />
-        <ornament kind="christmas_lights" placement="TOP_RIGHT" xFraction="0.85" yFraction="0.00" sizeDp="66" alpha="0.95" animationStyle="TWINKLE_BURST" rotationDeg="3" translationXDp="2" translationYDp="2" scalePulse="0.06" durationMs="1600" delayMs="450" />
-        <ornament kind="christmas_bauble" placement="TOP_LEFT" xFraction="0.06" yFraction="0.03" sizeDp="42" alpha="0.94" animationStyle="HANGING_SWAY" rotationDeg="12" translationXDp="3" translationYDp="4" scalePulse="0.07" durationMs="2400" delayMs="140" />
-        <ornament kind="holly_leaf" placement="TOP_CENTER" xFraction="0.50" yFraction="0.01" sizeDp="38" alpha="0.90" animationStyle="CUTE_BOBBING" rotationDeg="6" translationXDp="3" translationYDp="5" scalePulse="0.09" durationMs="2650" delayMs="300" />
-        <ornament kind="candy_cane" placement="TOP_RIGHT" xFraction="0.93" yFraction="0.03" sizeDp="40" alpha="0.92" animationStyle="HANGING_SWAY" rotationDeg="14" translationXDp="4" translationYDp="5" scalePulse="0.08" durationMs="2200" delayMs="360" />
-        <ornament kind="snowflake" placement="FLOATING_TOP" xFraction="0.30" yFraction="0.12" sizeDp="24" alpha="0.86" animationStyle="FLUTTER_SWOOP" rotationDeg="30" translationXDp="14" translationYDp="20" scalePulse="0.14" durationMs="3500" delayMs="200" />
-        <ornament kind="snowflake" placement="LEFT_EDGE" xFraction="0.06" yFraction="0.42" sizeDp="26" alpha="0.82" animationStyle="FLUTTER_SWOOP" rotationDeg="34" translationXDp="12" translationYDp="24" scalePulse="0.14" durationMs="3700" delayMs="700" />
-        <ornament kind="snowflake" placement="RIGHT_EDGE" xFraction="0.93" yFraction="0.36" sizeDp="24" alpha="0.82" animationStyle="FLUTTER_SWOOP" rotationDeg="28" translationXDp="12" translationYDp="22" scalePulse="0.14" durationMs="3400" delayMs="420" />
-        <ornament kind="christmas_gift" placement="BOTTOM_LEFT" xFraction="0.08" yFraction="0.84" sizeDp="42" alpha="0.92" animationStyle="CUTE_BOBBING" rotationDeg="8" translationXDp="4" translationYDp="9" scalePulse="0.12" durationMs="2100" delayMs="150" />
-        <ornament kind="christmas_bauble" placement="BOTTOM_RIGHT" xFraction="0.91" yFraction="0.83" sizeDp="36" alpha="0.88" animationStyle="CUTE_BOBBING" rotationDeg="10" translationXDp="5" translationYDp="7" scalePulse="0.09" durationMs="2500" delayMs="500" />
+        <ornament kind="christmas_lights" placement="TOP_LEFT" xFraction="0.15" yFraction="0.00" sizeDp="66" alpha="0.90" animationStyle="TWINKLE_BURST" rotationDeg="1" translationXDp="1" translationYDp="1" scalePulse="0.025" durationMs="4200" delayMs="0" />
+        <ornament kind="christmas_lights" placement="TOP_RIGHT" xFraction="0.85" yFraction="0.00" sizeDp="66" alpha="0.90" animationStyle="TWINKLE_BURST" rotationDeg="1" translationXDp="1" translationYDp="1" scalePulse="0.025" durationMs="4600" delayMs="1150" />
+        <ornament kind="christmas_bauble" placement="TOP_LEFT" xFraction="0.06" yFraction="0.03" sizeDp="42" alpha="0.88" animationStyle="HANGING_SWAY" rotationDeg="4.5" translationXDp="1.5" translationYDp="2" scalePulse="0.02" durationMs="4800" delayMs="380" />
+        <ornament kind="holly_leaf" placement="TOP_CENTER" xFraction="0.50" yFraction="0.01" sizeDp="38" alpha="0.85" animationStyle="CUTE_BOBBING" rotationDeg="2" translationXDp="1" translationYDp="2" scalePulse="0.025" durationMs="5200" delayMs="820" />
+        <ornament kind="candy_cane" placement="TOP_RIGHT" xFraction="0.93" yFraction="0.03" sizeDp="40" alpha="0.86" animationStyle="HANGING_SWAY" rotationDeg="5" translationXDp="1.5" translationYDp="2" scalePulse="0.02" durationMs="4500" delayMs="1420" />
+        <ornament kind="snowflake" placement="FLOATING_TOP" xFraction="0.30" yFraction="0.12" sizeDp="24" alpha="0.76" animationStyle="FLUTTER_SWOOP" rotationDeg="12" translationXDp="6" translationYDp="9" scalePulse="0.04" durationMs="5800" delayMs="540" />
+        <ornament kind="snowflake" placement="LEFT_EDGE" xFraction="0.06" yFraction="0.42" sizeDp="26" alpha="0.72" animationStyle="FLUTTER_SWOOP" rotationDeg="14" translationXDp="6" translationYDp="10" scalePulse="0.04" durationMs="6200" delayMs="1750" />
+        <ornament kind="snowflake" placement="RIGHT_EDGE" xFraction="0.93" yFraction="0.36" sizeDp="24" alpha="0.72" animationStyle="FLUTTER_SWOOP" rotationDeg="11" translationXDp="5" translationYDp="9" scalePulse="0.04" durationMs="5600" delayMs="960" />
+        <ornament kind="christmas_gift" placement="BOTTOM_LEFT" xFraction="0.08" yFraction="0.84" sizeDp="42" alpha="0.86" animationStyle="CUTE_BOBBING" rotationDeg="2.5" translationXDp="1.5" translationYDp="3.5" scalePulse="0.035" durationMs="4400" delayMs="640" />
+        <ornament kind="christmas_bauble" placement="BOTTOM_RIGHT" xFraction="0.91" yFraction="0.83" sizeDp="36" alpha="0.82" animationStyle="CUTE_BOBBING" rotationDeg="3" translationXDp="1.5" translationYDp="3" scalePulse="0.03" durationMs="4900" delayMs="1280" />
     </ornaments>
 </theme>
