@@ -4,84 +4,68 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="dv-key" content="halloween" />
-  <meta name="dv-name" content="Halloween Spook" />
+  <meta name="dv-name" content="Spooky Night" />
   <meta name="dv-badge-text" content="Halloween" />
-  <meta name="dv-badge-icon" content="ghost" />
+  <meta name="dv-badge-icon" content="pumpkin" />
   <meta name="dv-primary-color" content="#EA580C" />
-  <meta name="dv-accent-color" content="#A3E635" />
-  <meta name="dv-header-bg" content="linear-gradient(135deg, #431407 0%, #9A3412 50%, #EA580C 100%)" />
-  <meta name="dv-card-bg" content="#1C1917" />
-  <meta name="dv-text-color" content="#FAFAF9" />
-  <title>Halloween Theme - DramaView</title>
+  <meta name="dv-accent-color" content="#A855F7" />
+  <meta name="dv-header-bg" content="#1A1226" />
+  <meta name="dv-surface-bg" content="#120E1A" />
+  <meta name="dv-card-stroke" content="#3D2658" />
+  <title>Spooky Night</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0C0A09;
-      color: #FAFAF9;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
+    :root { --dv-safe-top: 0px; --dv-safe-left: 0px; --dv-safe-right: 0px; --dv-scale: 1; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+      background: transparent; pointer-events: none !important; user-select: none !important;
     }
-    .preview {
-      max-width: 360px;
-      width: 100%;
-      background: #1C1917;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+    * { pointer-events: none !important; user-select: none !important; }
+    .dv-layer { position: fixed; inset: 0; overflow: hidden; }
+    .dv-mist {
+      position: absolute; top: 0; left: 0; right: 0; height: calc(115px * var(--dv-scale));
+      background: radial-gradient(ellipse at 20% 0%, rgba(168, 85, 247, 0.16), transparent 65%),
+                  radial-gradient(ellipse at 85% 0%, rgba(234, 88, 12, 0.14), transparent 60%);
     }
-    .header {
-      background: linear-gradient(135deg, #431407 0%, #9A3412 50%, #EA580C 100%);
-      padding: 20px;
-      text-align: center;
+    .dv-ember {
+      position: absolute; border-radius: 50%;
+      background: radial-gradient(circle, #FB923C 0%, rgba(234, 88, 12, 0) 75%);
+      will-change: transform, opacity;
+      animation: dv-drift var(--dur, 5s) ease-in-out infinite alternate;
     }
-    .header h1 { font-size: 1.25rem; font-weight: 700; }
-    .header p { opacity: 0.9; font-size: 0.875rem; margin-top: 4px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.15);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      margin-top: 12px;
+    @keyframes dv-drift {
+      0% { transform: translate3d(0, 0, 0) scale(0.9); opacity: 0.25; }
+      100% { transform: translate3d(8px, -12px, 0) scale(1.2); opacity: 0.72; }
     }
-    .content { padding: 20px; }
-    .card {
-      background: #292524;
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
-    }
-    .card h3 { font-size: 0.95rem; margin-bottom: 4px; }
-    .card p { font-size: 0.8rem; opacity: 0.7; }
+    html.dv-paused *, html[data-reduce-motion="true"] * { animation-play-state: paused !important; }
   </style>
 </head>
 <body>
-  <div class="preview">
-    <div class="header">
-      <h1>Halloween Spook</h1>
-      <p>Trick or treat night</p>
-      <div class="badge">
-        <span>👻</span>
-        <span>Halloween</span>
-      </div>
-    </div>
-    <div class="content">
-      <div class="card">
-        <h3>Featured Drama</h3>
-        <p>Spooky special selection</p>
-      </div>
-      <div class="card">
-        <h3>Horror Picks</h3>
-        <p>Chilling stories for the night</p>
-      </div>
-    </div>
+  <div class="dv-layer" aria-hidden="true">
+    <div class="dv-mist"></div>
+    <div id="dv-embers"></div>
   </div>
+  <script>
+    (function () {
+      var box = document.getElementById('dv-embers');
+      function render(m) {
+        var count = Math.min(16, Math.max(4, (m && m.particleBudget) || 10));
+        var scale = (m && m.scale) || 1;
+        box.innerHTML = '';
+        for (var i = 0; i < count; i++) {
+          var e = document.createElement('span');
+          e.className = 'dv-ember';
+          var sz = (7 + (i % 4) * 2.2) * scale;
+          e.style.width = sz + 'px'; e.style.height = sz + 'px';
+          e.style.left = ((i * 21 + 9) % 94) + '%';
+          e.style.top = (8 + ((i * 31 + 4) % 78)) + '%';
+          e.style.setProperty('--dur', (4.0 + (i % 4) * 0.9) + 's');
+          e.style.animationDelay = (-i * 0.5) + 's';
+          box.appendChild(e);
+        }
+      }
+      render(window.__dvThemeMetrics || {});
+      window.addEventListener('dv:theme-layout', function (e) { render(e.detail || {}); });
+    })();
+  </script>
 </body>
 </html>
