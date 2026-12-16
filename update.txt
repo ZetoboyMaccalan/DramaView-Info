@@ -3,6 +3,6 @@
 ## `v2.5.3-Helium`
 
 * Penambahan **`adblock`** built-in & raw
-* Penambahan dan optimasi *script loader* dalam *tools*
+* Penambahan dan optimasi **`script loader`** dalam **`tools`**
 * Memperbarui beberapa UI yang tidak konsisten
-* Perapihan tampilan UI *tools* agar lebih *compact* dan konsisten
+* Perapihan tampilan UI **`tools`** agar lebih **`compact`** dan konsisten
