@@ -1,0 +1,15 @@
+<theme>
+    <key>ramadhan</key>
+    <name>Ramadhan Mubarak</name>
+    <primaryColor>#0F766E</primaryColor>
+    <accentColor>#FBBF24</accentColor>
+    <headerBg>#0B2239</headerBg>
+    <surfaceBg>#0D1B2A</surfaceBg>
+    <cardStroke>#1E4E5F</cardStroke>
+    <badgeText>Ramadhan Edition</badgeText>
+    <badgeIcon>crescent_star</badgeIcon>
+    <overlayEnabled>true</overlayEnabled>
+    <overlayType>lantern_glow</overlayType>
+    <overlayAlpha>0.08</overlayAlpha>
+    <overlayTint>#FBBF24</overlayTint>
+</theme>

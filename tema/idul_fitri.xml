@@ -1,0 +1,15 @@
+<theme>
+    <key>idul_fitri</key>
+    <name>Eid Mubarak</name>
+    <primaryColor>#15803D</primaryColor>
+    <accentColor>#FDE047</accentColor>
+    <headerBg>#0B2E1E</headerBg>
+    <surfaceBg>#091F16</surfaceBg>
+    <cardStroke>#22543D</cardStroke>
+    <badgeText>Idul Fitri</badgeText>
+    <badgeIcon>ketupat</badgeIcon>
+    <overlayEnabled>true</overlayEnabled>
+    <overlayType>ketupat_glow</overlayType>
+    <overlayAlpha>0.08</overlayAlpha>
+    <overlayTint>#FDE047</overlayTint>
+</theme>

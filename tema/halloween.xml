@@ -1,0 +1,15 @@
+<theme>
+    <key>halloween</key>
+    <name>Halloween Night</name>
+    <primaryColor>#EA580C</primaryColor>
+    <accentColor>#A855F7</accentColor>
+    <headerBg>#1A1226</headerBg>
+    <surfaceBg>#120D1B</surfaceBg>
+    <cardStroke>#4C1D95</cardStroke>
+    <badgeText>Spooky Night</badgeText>
+    <badgeIcon>pumpkin</badgeIcon>
+    <overlayEnabled>true</overlayEnabled>
+    <overlayType>spooky_mist</overlayType>
+    <overlayAlpha>0.09</overlayAlpha>
+    <overlayTint>#FB923C</overlayTint>
+</theme>

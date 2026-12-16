@@ -1,0 +1,15 @@
+<theme>
+    <key>christmas</key>
+    <name>Merry Christmas</name>
+    <primaryColor>#B91C1C</primaryColor>
+    <accentColor>#34D399</accentColor>
+    <headerBg>#182334</headerBg>
+    <surfaceBg>#0F172A</surfaceBg>
+    <cardStroke>#334155</cardStroke>
+    <badgeText>Holiday Theme</badgeText>
+    <badgeIcon>snowflake</badgeIcon>
+    <overlayEnabled>true</overlayEnabled>
+    <overlayType>snowfall</overlayType>
+    <overlayAlpha>0.09</overlayAlpha>
+    <overlayTint>#E2E8F0</overlayTint>
+</theme>

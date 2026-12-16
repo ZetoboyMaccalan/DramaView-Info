@@ -1,0 +1,15 @@
+<theme>
+    <key>new_year</key>
+    <name>Happy New Year</name>
+    <primaryColor>#2563EB</primaryColor>
+    <accentColor>#FACC15</accentColor>
+    <headerBg>#111827</headerBg>
+    <surfaceBg>#0B1120</surfaceBg>
+    <cardStroke>#374151</cardStroke>
+    <badgeText>New Year</badgeText>
+    <badgeIcon>fireworks</badgeIcon>
+    <overlayEnabled>true</overlayEnabled>
+    <overlayType>fireworks</overlayType>
+    <overlayAlpha>0.08</overlayAlpha>
+    <overlayTint>#FACC15</overlayTint>
+</theme>

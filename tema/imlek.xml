@@ -1,0 +1,15 @@
+<theme>
+    <key>imlek</key>
+    <name>Gong Xi Fa Cai</name>
+    <primaryColor>#DC2626</primaryColor>
+    <accentColor>#FBBF24</accentColor>
+    <headerBg>#2B0B0E</headerBg>
+    <surfaceBg>#1C080A</surfaceBg>
+    <cardStroke>#7F1D1D</cardStroke>
+    <badgeText>Lunar New Year</badgeText>
+    <badgeIcon>lantern</badgeIcon>
+    <overlayEnabled>true</overlayEnabled>
+    <overlayType>red_lantern</overlayType>
+    <overlayAlpha>0.09</overlayAlpha>
+    <overlayTint>#FBBF24</overlayTint>
+</theme>
