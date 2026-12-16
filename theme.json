@@ -3,7 +3,7 @@
   "themes": {
     "ramadhan": false,
     "idul_fitri": false,
-    "christmas": false,
+    "christmas": true,
     "halloween": false,
     "new_year": false,
     "imlek": false
