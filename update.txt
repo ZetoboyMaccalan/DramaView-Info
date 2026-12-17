@@ -1,8 +1,18 @@
-# Update Log: DramaView
+## v2.6-Lithium
 
-## `v2.5.3-Helium`
+* Merapikan beberapa logika system
 
-* Penambahan **`adblock`** built-in & raw
-* Penambahan dan optimasi **`script loader`** dalam **`tools`**
-* Memperbarui beberapa UI yang tidak konsisten
-* Perapihan tampilan UI **`tools`** agar lebih **`compact`** dan konsisten
+* Penghapusan link platform bawaan yang terikat langsung di dalam aplikasi dan dialihkan ke **custom link** dari user
+- Penyesuaian pembatasan Android 13+ pada **Audio Transcript & Translate** agar tetap dapat digunakan pada versi Android di bawahnya
+
+* Penataan ulang UI **Alat & Kustomisasi** dengan struktur tab terpisah (**Anti Lag**, **DNS & Adblock**, **VPN & Privacy**, **Subtitle & Translate**, **Terjemahan Web**, dan **Pengaturan Unduhan**), integrasi **Block Ads**, penggantian swipe-to-close dengan tombol **Close**, serta toggle **Mode Browser / Mode Normal**
+
+* Pemindahan **IP & Privacy Protection** ke tab **VPN & Privacy** serta penambahan fitur **VPN 1.1.1.1** bawaan
+
+* Pemindahan **Lokasi Penyimpanan Unduhan** ke tab **Pengaturan Unduhan** (fixed settings tab) lengkap dengan toggle **Download** (default **OFF**) dan opsi **Download Boost**
+
+* Penambahan opsi lanjutan/advanced pada tab **Terjemahan Web**, peningkatan **force translate** agar minim teks ketinggalan, serta toast/popup status yang auto-hide dalam **3–5 detik** setelah selesai
+
+* Penambahan filter pada beberapa fitur yang **DIGUNAKAN** user untuk melakukan perubahan/penimpaan teks DOM. Kini modifikasi visual diblokir sepenuhnya!
+
+* Penambahan **Mode Komik** kondisional (aktif hanya di kategori **Komik** dan otomatis mati + disabled di luar kategori **Komik**) beserta **pinch-to-zoom** khusus saat **Mode Komik** aktif
