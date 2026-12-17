@@ -1,9 +1,3 @@
-# ADA UPDATE MINOR & HOTFIX
+# * DIINFOKAN, FUNGSI APLIKASI INI AKAN DIGANTI MENJADI LAYANAN UNTUK AKSES CEPAT MEMBUKA WEB. JADI SEMUA SOURCE TIDAK AKAN TERTANAM DALAM APLIKASI, MELAINKAN KALIAN SEBAGAI USERLAH YANG BISA MENAMBAHKAN SENDIRI SECARA LOKAL.
 
-# Maaf ngagetin & mengganggu kenyamanannya, cuma mau ngasih tau aja.. kalau `update` selanjutnya bakal agak ngaret/lambat. Dikarenakan:
-
-* 1. Saya kadang sibuk, kadang engga.. capek kalau waktunya mepet mulu wkwkwk.
-* 2. On/Aktif di beberapa project, seperti bot discord dan komunitas di discord yang harus sering pantau biar ngga ada yang rusuh. Bot saya juga masih make node versi lama, jadi harus ku update script secara bertahap biar support node baru.
-* 3. Pengen healing dikit dikit, melepaskan tugas berat yg bikin otak & mental capek.
-
-Dan makasih udah mau make app ini, app 100% tetap akan free tanpa ada Donation link dan sebagainya. Karna project app ini sebagai hobi aja. Selamat menikmati tontonannya kembali :3
+* CATATAN: DIKARENAKAN ADA PERUBAHAN DARI SEBAGIAN BESAR FITUR YANG AKAN MENDATANG.
