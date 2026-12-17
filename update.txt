@@ -1,4 +1,4 @@
-## v2.6-Lithium
+[Version: v2.6-Lithium]
 
 * Merapikan beberapa logika system
 
