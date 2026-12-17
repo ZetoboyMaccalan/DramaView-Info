@@ -1,3 +1,9 @@
-# * DIINFOKAN, FUNGSI APLIKASI INI AKAN DIGANTI MENJADI LAYANAN UNTUK AKSES CEPAT MEMBUKA WEB. JADI SEMUA SOURCE TIDAK AKAN TERTANAM DALAM APLIKASI, MELAINKAN KALIAN SEBAGAI USERLAH YANG BISA MENAMBAHKAN SENDIRI SECARA LOKAL.
+* Mulai hari ini dan saat ini, aplikasi sudah resmi menjadi keputusan dsn kehendak pengguna.
 
-* CATATAN: DIKARENAKAN ADA PERUBAHAN DARI SEBAGIAN BESAR FITUR YANG AKAN MENDATANG.
+* Aplikasi ini masih akan terus dikembangkan, namun dengan update terkait batasan serta pemblokiran atas modifikasi/tools untuk merubah status Hak Cipta dan visual lainnya. 
+
+* Aplikasi dirancang sepenuhnya untuk mengakses cepat website tertentu/yang kalian tambahkan sendiri. Tapi perlu diingat, bahwa lisensi `HAK CIPTA` atas pengembang platfrom tersebut tetap berlaku!
+
+## CATATAN DARI ADMIN SEKALIGUS DEV APP INI: Jangan melakukan hal yang membuat, mengubah atau memodifikasi, serta yang mengklaim kepemilikan dari `HAK CIPTA` aslinya
+
+* Tambahan: Fitur VPN bawaan masih tergolong eksperimental, jadi belum sepenuhnya stabil dan masih dalam uji coba.
