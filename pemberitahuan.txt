@@ -1,4 +1,15 @@
-* Mulai hari ini dan saat ini, aplikasi sudah resmi menjadi keputusan dsn kehendak pengguna.
+## 14:28 WIB
+* Halo, makasih sebelumnya buat para pengguna yang make aplikasi ini. Untuk kedepannya, update aplikasi ini hanya untuk memperbaiki beberapa bug yang diketahui.
+
+Q: Kenapa ngga update fitur lagi?
+A: Mau bikin project baru.
+Q: Project baru apa tuh?
+A: Ya ada lah pokoknya. Ngga perlu ditunggu, karna projectnya bakal jadi private project (butuh test dulu)
+
+
+-
+## 6:00 WIB
+* Mulai hari ini dan saat ini, aplikasi sudah resmi menjadi keputusan dan kehendak pengguna.
 
 * Aplikasi ini masih akan terus dikembangkan, namun dengan update terkait batasan serta pemblokiran atas modifikasi/tools untuk merubah status Hak Cipta dan visual lainnya. 
 
